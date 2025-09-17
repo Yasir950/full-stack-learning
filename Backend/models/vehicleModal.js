@@ -1,0 +1,35 @@
+const mongoose = require('mongoose');
+
+const vehicleSchema = new mongoose.Schema({
+  vin:{ type: String, required: true, unique: true },
+  lot:{ type: String, required: true },
+  auction_image:{ type: String },
+  maker:{ type: String, required: true },
+  model:{ type: String, required: true },
+  color:{ type: String },
+  company:{ type: String },
+  year:{ type: Number },
+  vehicle_type:{ type: String },
+  car_condition:{ type: String },
+  car_title:{ type: String },
+  title_type:{ type: String },
+  car_key:{ type: String },
+  purchase_date:{ type: Date },
+  region:{ type: String },
+  state:{ type: String },
+  city:{ type: String },
+  auction_location:{ type: String },
+  auction_price:{ type: Number },
+  gate_pass_pin:{ type: String },
+  address:{ type: String },
+  focal_person_phone:{ type: String },
+  destination_status:{ type: String },
+  current_status:{ type: Object },
+  approval_status:{ type: String },
+  invoice:{ type: String },
+  images:{ type: [String] },
+  payment_status:{ type: String },
+  history:{ type: [String] },
+})
+
+module.exports = mongoose.model('Vehicle', vehicleSchema);
